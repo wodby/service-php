@@ -11,28 +11,28 @@ options:
 - version: '8.5'
   default: true
   eol: '2029-12-31T00:00:00+00:00'
-  tag: 8.5-r22
-  digest: sha256:fd753b22b7fb85c95f8f3a97dde3f775223190e28e462919a01d63fba3c7ab21
-  devTag: 8.5-dev-r22
-  devDigest: sha256:af27f8f942e10b9ea7827b65297eca47aa555780b102e07f8917c7fe74e1cbf7
+  tag: 8.5-r23
+  digest: sha256:70200c236ad4b011b1b7226912a36521cd3df7f574227481335087e21cab8201
+  devTag: 8.5-dev-r23
+  devDigest: sha256:80d960a3344d78c44b92034950438cf36c56a0633a3a9a747e7ad026081336ab
 - version: '8.4'
   eol: '2028-12-31T00:00:00+00:00'
-  tag: 8.4-r22
-  digest: sha256:355767985bc284e0a72eb9195407f60c1e62ee51dcab0da1ad23a143bf9d62fb
-  devTag: 8.4-dev-r22
-  devDigest: sha256:1b418b60bacb70c694c5c2220c88560f5a71bb2b21a07f9c314609998121efc2
+  tag: 8.4-r23
+  digest: sha256:92545eb45529a4d4701dd0546000ec82791665687d24d24f7d3501be21d2fe2d
+  devTag: 8.4-dev-r23
+  devDigest: sha256:ae9e758f694b539294aa7d8ebdfaec470261890a26e6e001120450e4e09a0020
 - version: '8.3'
   eol: '2027-12-31T00:00:00+00:00'
-  tag: 8.3-r22
-  digest: sha256:025ce792a77178ddc95b355f016dcaee39d9491b29fe1725eaa22c96ff2a00a7
-  devTag: 8.3-dev-r22
-  devDigest: sha256:e966f3281849908223b4ab0e6975cdf036fd385264151da69b7584f619fe13af
+  tag: 8.3-r23
+  digest: sha256:f4d2b27aa2eb2345b5ca5ce765392614c54475c2010263f698d96a866c4a8325
+  devTag: 8.3-dev-r23
+  devDigest: sha256:2983b7b520c512870d66d0c90e20a1c5c88347e9a9d4fae185793286bc901745
 - version: '8.2'
   eol: '2026-12-31T00:00:00+00:00'
-  tag: 8.2-r22
-  digest: sha256:e7e3fd5bb0eb981cfdbe774b6da7a54174efb69ec78a48d884a0e2299580c7ac
-  devTag: 8.2-dev-r22
-  devDigest: sha256:561f407c641939fe8a1645df93fced7fe0e5c97db7dd2d4cd37dea8669334e57
+  tag: 8.2-r23
+  digest: sha256:d40daf3739f55ec2977b784bbb56c245599184c875b8970e74395c4e255a3aab
+  devTag: 8.2-dev-r23
+  devDigest: sha256:902ce7b02c83980897f62c3bb0ae16a8fa94a63c8ee13fa1824615033f567710
 endpoints:
 - name: fpm
   ports:
